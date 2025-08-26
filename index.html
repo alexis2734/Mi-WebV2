@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Gomez - Portafolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header>
+    <nav>
+      <h1 class="logo">😼Alexis Gomez</h1>
+      <ul class="nav-links">
+        <li><a href="#inicio" class="active">🏠Inicio</a></li>
+        <li><a href="#about">🧔Sobre Mi</a></li>
+        <li><a href="#skills">🛠️Habilidades</a></li>
+        <li><a href="#projects">🚀Proyectos</a></li>
+        <li><a href="#education">🎓Educación</a></li>
+        <li><a href="#contact">✉️Contacto</a></li>
+      </ul>
+      <button id="menuBtn">☰</button>
+      <button id="modoOscuroBtn">☀️</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero fade-in">
+    <div class="hero-content">
+      <h2>¡Hola! Soy <span>Alex Gomez</span></h2>
+      <p>(😼Alexis)</p>
+      <p>Estudiante de Informática, desarrollador web y creador de mods para FNF.</p>
+      <a href="#contact" class="btn">Contáctame ✉️</a>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section id="about" class="about fade-in">
+    <h2>Sobre mí</h2>
+    <p>Hola, soy <strong>Alex Gomez</strong> (😼Alexis), un joven apasionado por la informática, desarrollo web y mods de juegos como FNF. Me encanta combinar creatividad y programación para crear proyectos únicos.</p>
+    <ul>
+      <li><strong>Ubicación:</strong> Guatemala</li>
+      <li><strong>Intereses:</strong> Programación, diseño web, IA, mods de juegos</li>
+      <li><strong>Idiomas:</strong> Español (nativo), Inglés (intermedio)</li>
+      <li><strong>Hobbies:</strong> Videojuegos, música, crear mods, explorar nuevas tecnologías</li>
+      <li><strong>Objetivos:</strong> Ser un profesional creativo y destacado en tecnología y videojuegos</li>
+    </ul>
+  </section>
+
+  <!-- HABILIDADES -->
+  <section id="skills" class="skills fade-in">
+    <h2>Habilidades</h2>
+    <p>Estas son algunas de las pocas habilidades que poseo</p>
+    <ul>
+      <li><strong>Programación:</strong> Me gusta trabajar con C#, Algo de Visual Basic, HTML, Phyton, y aunque no esté a la altura me gusta aprender mientras trabajo</li>
+      <li><strong>Web:</strong> Crear páginas con HTML, CSS y JS es divertido y me permite mostrar mis ideas.</li>
+      <li><strong>Bases de datos:</strong> Sé usar MySQL para organizar información en mis proyectos.</li>
+      <li><strong>Herramientas:</strong> Visual Studio, VS Code, TRAE y a veces Unity para crear juegos pequeños.</li>
+      <li><strong>Creatividad:</strong> Combino mis ideas de programación y diseño para crear cosas nuevas.</li>
+    </ul>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section id="projects" class="projects fade-in">
+    <h2>Mis Proyectos Más Grandes</h2>
+    <h3>La mayoría fueron trabajos realizados en aula de clases</h3>
+    <div class="cards">
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/888/888847.png" alt="CRUD" class="card-img" />
+        <h3>CRUD C# + MySQL</h3>
+        <p>Aplicación de inventario con gestión completa de productos, categorías y proveedores.</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="Login" class="card-img" />
+        <h3>Sistema de Login</h3>
+        <p>Sistema de autenticación seguro en C# con recuperación de contraseña.</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/919/919825.png" alt="Web" class="card-img" />
+        <h3>Página Web Personal</h3>
+        <p>Página moderna creada con HTML, CSS y JS para mostrar mi perfil y proyectos.</p>
+      </div>
+      <div class="card">
+        <img src="unnamed(1).png" alt="Mod FNF" class="card-img" />
+        <h3>Mods para FNF</h3>
+        <p>Creación de mods con nuevos personajes, canciones y mecánicas para la comunidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCACIÓN -->
+  <section id="education" class="education fade-in">
+    <h2>Educación</h2>
+    <p>Actualmente estoy estudiando informática y aprendiendo cada día más sobre desarrollo web y programación:</p>
+    <ul>
+      <li><strong>Estudios actuales:</strong> INFORMATICA</li>
+      <li><strong>Meta:</strong> Convertirme en un desarrollador creativo y profesional que pueda crear programas y juegos interesantes.</li>
+    </ul>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contact" class="contact fade-in">
+    <h2>Contáctame</h2>
+    <p>Envía un mensaje y te responderé pronto 😊</p>
+    <p>Hablemos y conozcámonos para realizar algún proyecto juntos</p>
+    <form id="contactForm">
+      <input type="text" name="from_name" placeholder="Tu nombre" required>
+      <input type="email" name="from_email" placeholder="Tu correo" required>
+      <textarea name="message" placeholder="Escribe tu mensaje y adjunta tu correo..." required></textarea>
+      <button type="submit" class="btn">Enviar</button>
+      <p id="formMessage"></p>
+    </form>
+  </section>
+
+  <!-- REDES -->
+  <section class="socials fade-in">
+    <h2>¡Conéctate conmigo!</h2>
+    <p>Sigue mis redes para ver mis proyectos y novedades:</p>
+    <p><a href="https://link.me/08_alexis" target="_blank" rel="noopener noreferrer">Mis Redes sociales aquí, den click :)</a></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Alex Gomez | Diseñado y creado con fines educativos</p>
+  </footer>
+
+  <script src="scrip.js"></script>
+</body>
+</html>
